@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faisal Rehman | Data Scientist & AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Faisal Rehman - Data Scientist and AI & ML Engineer specializing in Machine Learning, NLP, Computer Vision, MLOps, and Data Pipelines.">
+  <meta name="keywords" content="Faisal Rehman, Data Scientist, Machine Learning Engineer, AI Engineer, NLP, Computer Vision, Python, TensorFlow, PyTorch, Lahore Pakistan">
+  <meta name="author" content="Faisal Rehman">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Faisal Rehman | Data Scientist & AI/ML Engineer">
+  <meta property="og:description" content="Results-driven Data Scientist & Python Developer with hands-on experience building and deploying machine learning models, REST APIs, and automated data pipelines.">
+  <meta property="og:type" content="website">
+
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <!-- Immediate Theme Enforcer -->
+  <script>
+    document.documentElement.setAttribute('data-theme', 'dark');
+    try {
+      localStorage.setItem('fr_theme', 'dark');
+    } catch(e) {}
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=8.0">
+</head>
+<body>
+  <!-- Neural Canvas Background -->
+  <canvas id="neural-canvas"></canvas>
+  <div class="glow-orb glow-orb-1"></div>
+  <div class="glow-orb glow-orb-2"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" id="navbar">
+      <a href="#hero" class="brand-logo" aria-label="Faisal Rehman Home">
+        <span class="logo-symbol">FR</span>
+        <span class="logo-name">Faisal Rehman</span>
+      </a>
+
+      <!-- Desktop Menu Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme" title="Toggle Light/Dark Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <!-- Leaf Button (Next to Hire Me) -->
+        <button id="color-cycle-btn" class="theme-toggle-btn leaf-btn" aria-label="Toggle Leaf Green Accent" title="Toggle Leaf Green Accent">
+          <i class="fa-solid fa-leaf"></i>
+        </button>
+
+        <!-- Hire Me Button -->
+        <a href="#contact" class="btn btn-primary btn-sm nav-cv-btn" id="hire-me-btn">
+          <span>Hire Me</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle-btn" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="brand-logo"><span class="logo-symbol">FR</span> Faisal Rehman</span>
+      <button class="mobile-close-btn" id="mobile-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-link"><i class="fa-solid fa-user-astronaut"></i> About</a></li>
+      <li><a href="#skills" class="mobile-link"><i class="fa-solid fa-microchip"></i> Skills</a></li>
+      <li><a href="#projects" class="mobile-link"><i class="fa-solid fa-layer-group"></i> Projects</a></li>
+      <li><a href="#experience" class="mobile-link"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+      <li><a href="#education" class="mobile-link"><i class="fa-solid fa-graduation-cap"></i> Education & Certs</a></li>
+      <li><a href="#contact" class="mobile-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+    </ul>
+    <div class="mobile-menu-footer">
+      <a href="#contact" class="btn btn-primary btn-block">
+        Hire Me
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Availability Badge -->
+          <div class="badge-status">
+            <span class="status-indicator">
+              <span class="status-ping"></span>
+              <span class="status-dot"></span>
+            </span>
+            <span>Available for Data Science & AI/ML Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Faisal Rehman</span>
+          </h1>
+
+          <div class="hero-typewriter">
+            <span class="type-prefix">I am a </span>
+            <span class="type-text" id="typewriter"></span>
+            <span class="type-cursor">|</span>
+          </div>
+
+          <p class="hero-bio">
+            Results-driven <strong>Data Scientist</strong> and <strong>AI & ML Engineer</strong> with hands-on experience building and deploying end-to-end machine learning models, production REST APIs, and automated data pipelines across the full lifecycle.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Start Project
+            </a>
+            <a href="Faisal_Rehman_CV.pdf" download="Faisal_Rehman_CV.pdf" target="_blank" class="btn btn-outline">
+              <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <a href="https://linkedin.com/in/faisal-rehman-057088278" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:faisalrehman9t6t@gmail.com" class="social-icon" aria-label="Email Faisal">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+923211954663" class="social-icon" aria-label="Call Faisal">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Circular Portrait with Animated Cyber Orbital Lines & Logo Badges -->
+        <div class="hero-visual">
+          <div class="hero-portrait-frame">
+            <div class="portrait-glow"></div>
+            
+            <!-- Animated Orbital Rings & Lines -->
+            <div class="orbital-ring ring-1"></div>
+            <div class="orbital-ring ring-2"></div>
+            <svg class="orbital-svg" viewBox="0 0 440 440">
+              <defs>
+                <linearGradient id="orbit-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.9" />
+                  <stop offset="50%" stop-color="#a855f7" stop-opacity="0.6" />
+                  <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+                </linearGradient>
+                <linearGradient id="orbit-grad-2" x1="100%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#a855f7" stop-opacity="0.9" />
+                  <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.6" />
+                  <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <!-- Outer Dashed Rotating Line -->
+              <circle class="orbit-path orbit-outer" cx="220" cy="220" r="195"></circle>
+              <!-- Mid Glowing Segment Line -->
+              <circle class="orbit-path orbit-mid" cx="220" cy="220" r="185"></circle>
+              <!-- Inner Ticked Line -->
+              <circle class="orbit-path orbit-inner" cx="220" cy="220" r="174"></circle>
+            </svg>
+
+            <!-- Circular Portrait Image -->
+            <img src="assets/images/profile.jpg?v=2" alt="Faisal Rehman - Data Scientist" class="hero-main-photo">
+            
+            <!-- Floating Logo Badges (Logos Only) -->
+            <div class="hero-floating-badge badge-top-left" title="Data Science & Artificial Intelligence">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div class="hero-floating-badge badge-top-right" title="SQL & Relational Databases">
+              <i class="fa-solid fa-database"></i>
+            </div>
+
+            <div class="hero-floating-badge badge-bottom-left" title="Python Development & MLOps">
+              <i class="fa-brands fa-python"></i>
+            </div>
+
+            <div class="hero-floating-badge badge-bottom-right" title="89% Model Accuracy & High Performance">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS & IMPACT BAR -->
+    <section class="metrics-section">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="metric-number" data-target="89">0</div>
+            <span class="metric-unit">%</span>
+            <div class="metric-label">Churn Model Accuracy</div>
+            <div class="metric-desc">Tuned with key feature importance for proactive retention</div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="metric-number" data-target="4">0</div>
+            <span class="metric-unit">+</span>
+            <div class="metric-label">Global Simulations</div>
+            <div class="metric-desc">Deloitte, JPMorgan Chase & Walmart (Forage)</div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
+            <div class="metric-number" data-target="15">0</div>
+            <span class="metric-unit">+</span>
+            <div class="metric-label">AI & MLOps Tools</div>
+            <div class="metric-desc">Python, TensorFlow, PyTorch, BERT, Docker, SQL</div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon"><i class="fa-solid fa-infinity"></i></div>
+            <div class="metric-number" data-target="100">0</div>
+            <span class="metric-unit">%</span>
+            <div class="metric-label">Full Lifecycle Pipeline</div>
+            <div class="metric-desc">From Raw Data Ingestion to Production REST API</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-user-tie"></i> Biography</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Bridging rigorous statistical modeling with production-grade AI engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Col: Persona & Highlights -->
+          <div class="about-card persona-card">
+            <div class="avatar-wrapper">
+              <div class="avatar-glow"></div>
+              <img src="assets/images/profile.jpg?v=2" alt="Faisal Rehman" class="avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="avatar-placeholder" style="display: none;">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+            </div>
+            <h3 class="persona-name">Faisal Rehman</h3>
+            <p class="persona-role">Data Scientist & AI / ML Engineer</p>
+            <div class="persona-location"><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</div>
+
+            <div class="persona-details-list">
+              <div class="detail-row">
+                <span class="detail-key"><i class="fa-solid fa-graduation-cap"></i> Degree</span>
+                <span class="detail-val">B.S. Data Science</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-key"><i class="fa-solid fa-university"></i> University</span>
+                <span class="detail-val">The Superior University Lahore</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-key"><i class="fa-solid fa-calendar-check"></i> Timeline</span>
+                <span class="detail-val">2021 – 2025</span>
+              </div>
+            </div>
+
+            <div class="persona-cta">
+              <a href="#contact" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-paper-plane"></i> Contact Me Directly
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Col: The Journey & Focus Areas -->
+          <div class="about-narrative">
+            <div class="narrative-card">
+              <h3 class="narrative-heading">
+                <i class="fa-solid fa-terminal"></i> Data-First Problem Solver
+              </h3>
+              <p>
+                I am a results-driven Data Scientist and Python Developer with end-to-end expertise spanning the entire machine learning lifecycle: exploratory data analysis (EDA), statistical modeling, feature engineering, neural network design, model evaluation, and deployment as containerized REST microservices.
+              </p>
+              <p>
+                My background combines rigorous academic training in <strong>Data Science</strong> with real-world industry simulations for world-class institutions including <strong>JPMorgan Chase & Co.</strong>, <strong>Deloitte Australia</strong>, and <strong>Walmart USA</strong>. Through these experiences, I have modeled default probabilities on loan portfolios, detected anomalies in cyber threat logs, and engineered custom algorithmic data structures.
+              </p>
+            </div>
+
+            <!-- Pillars Grid -->
+            <div class="pillars-grid">
+              <div class="pillar-card">
+                <div class="pillar-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="pillar-info">
+                  <h4>Predictive Modeling & EDA</h4>
+                  <p>Classification, regression, and clustering with quantifiable accuracy and feature interpretability.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon"><i class="fa-solid fa-comments"></i></div>
+                <div class="pillar-info">
+                  <h4>NLP & Transformers</h4>
+                  <p>Fine-tuning BERT, text sentiment analysis, tokenization, spaCy & NLTK linguistic processing.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
+                <div class="pillar-info">
+                  <h4>Computer Vision</h4>
+                  <p>Convolutional neural networks (CNNs), OpenCV pipelines, YOLO object detection & multi-class classification.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <div class="pillar-info">
+                  <h4>MLOps & Deployment</h4>
+                  <p>FastAPI, Flask, Docker containers, Streamlit dashboards, REST APIs, and automated Python workflows.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-microchip"></i> Arsenal</span>
+          <h2 class="section-title">Technical Expertise</h2>
+          <p class="section-subtitle">A balanced tech stack covering theory, engineering, and cloud deployment.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1: Machine Learning & AI -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon ml"><i class="fa-solid fa-brain"></i></div>
+              <h3>Machine Learning & AI</h3>
+            </div>
+            <p class="category-desc">Supervised, unsupervised, ensemble methods, and deep learning architectures.</p>
+            <div class="skill-badges">
+              <span class="skill-badge"><i class="fa-brands fa-python"></i> Scikit-Learn</span>
+              <span class="skill-badge"><i class="fa-solid fa-fire"></i> PyTorch</span>
+              <span class="skill-badge"><i class="fa-solid fa-diagram-project"></i> TensorFlow</span>
+              <span class="skill-badge"><i class="fa-solid fa-layer-group"></i> Keras</span>
+              <span class="skill-badge"><i class="fa-solid fa-robot"></i> Hugging Face</span>
+              <span class="skill-badge">Logistic Regression</span>
+              <span class="skill-badge">Random Forests & Ensembles</span>
+              <span class="skill-badge">Matrix Factorization</span>
+              <span class="skill-badge">Deep Neural Networks (CNN)</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 2: NLP & Computer Vision -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon nlp"><i class="fa-solid fa-comments"></i></div>
+              <h3>NLP & Computer Vision</h3>
+            </div>
+            <p class="category-desc">Transforming textual semantics and high-dimensional visual imagery into intelligence.</p>
+            <div class="skill-badges">
+              <span class="skill-badge"><i class="fa-solid fa-font"></i> BERT Transformers</span>
+              <span class="skill-badge"><i class="fa-solid fa-eye"></i> OpenCV</span>
+              <span class="skill-badge"><i class="fa-solid fa-crosshairs"></i> YOLO</span>
+              <span class="skill-badge">spaCy</span>
+              <span class="skill-badge">NLTK</span>
+              <span class="skill-badge">Sentiment Classification</span>
+              <span class="skill-badge">Text Preprocessing & TF-IDF</span>
+              <span class="skill-badge">Image Augmentation</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 3: Data Analysis & Visualization -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon data"><i class="fa-solid fa-chart-pie"></i></div>
+              <h3>Data Analysis & Visualization</h3>
+            </div>
+            <p class="category-desc">Extracting hidden signals, exploratory data analysis, and executive storytelling.</p>
+            <div class="skill-badges">
+              <span class="skill-badge"><i class="fa-solid fa-table"></i> Pandas</span>
+              <span class="skill-badge"><i class="fa-solid fa-calculator"></i> NumPy</span>
+              <span class="skill-badge"><i class="fa-solid fa-chart-line"></i> Matplotlib</span>
+              <span class="skill-badge"><i class="fa-solid fa-wave-square"></i> Seaborn</span>
+              <span class="skill-badge"><i class="fa-solid fa-chart-column"></i> Plotly</span>
+              <span class="skill-badge"><i class="fa-solid fa-table-cells"></i> Tableau</span>
+              <span class="skill-badge"><i class="fa-solid fa-file-excel"></i> Advanced Excel</span>
+              <span class="skill-badge">Statistical Hypothesis Testing</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 4: Deployment & MLOps -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon mlops"><i class="fa-solid fa-cubes"></i></div>
+              <h3>Deployment & MLOps</h3>
+            </div>
+            <p class="category-desc">Serving models as resilient, low-latency microservices with CI/CD hygiene.</p>
+            <div class="skill-badges">
+              <span class="skill-badge"><i class="fa-solid fa-bolt"></i> FastAPI</span>
+              <span class="skill-badge"><i class="fa-solid fa-flask"></i> Flask</span>
+              <span class="skill-badge"><i class="fa-solid fa-display"></i> Streamlit</span>
+              <span class="skill-badge"><i class="fa-brands fa-docker"></i> Docker</span>
+              <span class="skill-badge"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+              <span class="skill-badge"><i class="fa-solid fa-network-wired"></i> RESTful APIs</span>
+              <span class="skill-badge">Model Serialization (Pickle/ONNX)</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 5: Databases & Cloud -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon cloud"><i class="fa-solid fa-cloud"></i></div>
+              <h3>Cloud & Databases</h3>
+            </div>
+            <p class="category-desc">Relational, document, and cloud infrastructures powering data pipelines.</p>
+            <div class="skill-badges">
+              <span class="skill-badge"><i class="fa-brands fa-aws"></i> AWS (S3, EC2)</span>
+              <span class="skill-badge"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+              <span class="skill-badge"><i class="fa-solid fa-database"></i> MySQL</span>
+              <span class="skill-badge"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+              <span class="skill-badge"><i class="fa-solid fa-terminal"></i> SQL Querying</span>
+              <span class="skill-badge">Google Colab (GPU Compute)</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 6: Software Engineering & Tools -->
+          <div class="skill-category-card">
+            <div class="skill-category-header">
+              <div class="category-icon se"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3>Software Engineering & Methods</h3>
+            </div>
+            <p class="category-desc">Foundational computer science, algorithmic complexity, and system design.</p>
+            <div class="skill-badges">
+              <span class="skill-badge"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-badge"><i class="fa-brands fa-java"></i> Java</span>
+              <span class="skill-badge"><i class="fa-solid fa-terminal"></i> Bash Scripting</span>
+              <span class="skill-badge">Dynamic Programming</span>
+              <span class="skill-badge">UML Class Diagrams</span>
+              <span class="skill-badge">ER Diagrams</span>
+              <span class="skill-badge">Agile & Scrum</span>
+              <span class="skill-badge">Jupyter Notebooks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-diagram-project"></i> Portfolio Works</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Real-world AI models, deep learning architectures, and analytics solutions.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="ml">Machine Learning</button>
+          <button class="filter-btn" data-filter="nlp">NLP & APIs</button>
+          <button class="filter-btn" data-filter="cv">Computer Vision</button>
+          <button class="filter-btn" data-filter="quant">Quant & Analytics</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Customer Churn Prediction -->
+          <div class="project-card" data-category="ml">
+            <div class="project-header">
+              <div class="project-tag"><i class="fa-solid fa-chart-pie"></i> Machine Learning</div>
+              <span class="project-accuracy"><i class="fa-solid fa-bullseye"></i> 89% Accuracy</span>
+            </div>
+            <h3 class="project-title">Customer Churn Prediction Engine</h3>
+            <p class="project-summary">
+              End-to-end predictive framework designed to identify high-risk customer segments before churn occurs. Leveraged Logistic Regression with cross-validation and rigorous feature importance analysis to enable proactive business retention strategies.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> 89% Classification Accuracy</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Feature interpretability for stakeholders</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Complete ingestion & preprocessing pipeline</div>
+            </div>
+            <div class="project-stack">
+              <span>Python</span>
+              <span>Scikit-Learn</span>
+              <span>Pandas</span>
+              <span>Seaborn</span>
+              <span>Matplotlib</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-modal="modal-churn">
+                <i class="fa-solid fa-circle-info"></i> Project Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2: Sentiment Analysis API -->
+          <div class="project-card" data-category="nlp">
+            <div class="project-header">
+              <div class="project-tag"><i class="fa-solid fa-comments"></i> NLP & Transformers</div>
+              <span class="project-accuracy"><i class="fa-solid fa-bolt"></i> Real-Time REST API</span>
+            </div>
+            <h3 class="project-title">Real-Time Sentiment Analysis REST API</h3>
+            <p class="project-summary">
+              Production-ready RESTful service powered by a fine-tuned BERT (Bidirectional Encoder Representations from Transformers) model for instant customer review sentiment analysis, returning confidence scores and sentiment labels with low inference latency.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Fine-tuned BERT via Hugging Face</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Flask REST API endpoint architecture</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Sub-100ms real-time inference handling</div>
+            </div>
+            <div class="project-stack">
+              <span>BERT</span>
+              <span>Hugging Face</span>
+              <span>PyTorch</span>
+              <span>Flask</span>
+              <span>REST APIs</span>
+              <span>Docker</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-modal="modal-sentiment">
+                <i class="fa-solid fa-circle-info"></i> Project Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3: CNN Image Classifier -->
+          <div class="project-card" data-category="cv">
+            <div class="project-header">
+              <div class="project-tag"><i class="fa-solid fa-eye"></i> Computer Vision</div>
+              <span class="project-accuracy"><i class="fa-solid fa-network-wired"></i> Deep CNN</span>
+            </div>
+            <h3 class="project-title">Deep Multi-Class Image Classifier</h3>
+            <p class="project-summary">
+              Convolutional Neural Network (CNN) built in TensorFlow/Keras for multi-class visual recognition. Engineered custom image preprocessing, real-time data augmentation, convolutional pooling layers, and dropout regularization to prevent overfitting.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Multi-class visual category recognition</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Advanced image augmentation with OpenCV</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> High validation accuracy & confusion matrix</div>
+            </div>
+            <div class="project-stack">
+              <span>TensorFlow</span>
+              <span>Keras</span>
+              <span>OpenCV</span>
+              <span>NumPy</span>
+              <span>Matplotlib</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-modal="modal-cnn">
+                <i class="fa-solid fa-circle-info"></i> Project Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4: Recommendation Engine -->
+          <div class="project-card" data-category="ml">
+            <div class="project-header">
+              <div class="project-tag"><i class="fa-solid fa-brain"></i> Machine Learning</div>
+              <span class="project-accuracy"><i class="fa-solid fa-compress"></i> Matrix Factorization</span>
+            </div>
+            <h3 class="project-title">Personalized Recommendation Engine</h3>
+            <p class="project-summary">
+              High-performance collaborative filtering system leveraging matrix factorization (SVD) and cosine similarity to discover latent customer preferences, generate personalized suggestions, and optimize user engagement.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Collaborative filtering & latent factorization</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Low root-mean-squared error (RMSE)</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Top-N personalized recommendation ranking</div>
+            </div>
+            <div class="project-stack">
+              <span>Python</span>
+              <span>Matrix Factorization</span>
+              <span>Scikit-Learn</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-modal="modal-recommendation">
+                <i class="fa-solid fa-circle-info"></i> Project Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 5: JPMorgan Chase Quantitative Model -->
+          <div class="project-card" data-category="quant">
+            <div class="project-header">
+              <div class="project-tag"><i class="fa-solid fa-calculator"></i> Quantitative Research</div>
+              <span class="project-accuracy"><i class="fa-solid fa-building-columns"></i> JPMorgan Chase</span>
+            </div>
+            <h3 class="project-title">Loan Default Probability & FICO Model</h3>
+            <p class="project-summary">
+              Conducted statistical modeling on a book of loans to forecast customer probability of default. Applied dynamic programming algorithms to segment continuous FICO credit scores into optimal categorical risk buckets for default risk minimization.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Probability of Default (PD) modeling</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Dynamic programming credit categorization</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Financial risk distribution analysis</div>
+            </div>
+            <div class="project-stack">
+              <span>Quantitative Finance</span>
+              <span>Dynamic Programming</span>
+              <span>Statistical Modeling</span>
+              <span>Python</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-modal="modal-jpmorgan">
+                <i class="fa-solid fa-circle-info"></i> Project Details
+              </button>
+              <a href="assets/certificates/Quantitative_Research_completion_certificate.pdf" target="_blank" class="btn btn-sm btn-outline">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 6: Deloitte Forensic Analytics & Tableau Dashboard -->
+          <div class="project-card" data-category="quant">
+            <div class="project-header">
+              <div class="project-tag"><i class="fa-solid fa-chart-column"></i> Data Analytics</div>
+              <span class="project-accuracy"><i class="fa-solid fa-shield-halved"></i> Deloitte Australia</span>
+            </div>
+            <h3 class="project-title">Forensic Data Analytics & Anomaly Detection</h3>
+            <p class="project-summary">
+              Delivered forensic technology consulting simulation by interrogating web activity logs to identify cyber breach anomalies. Built interactive Tableau dashboards to visually communicate findings to executive leadership.
+            </p>
+            <div class="project-highlights">
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Interactive executive Tableau dashboard</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Web log cyber breach anomaly detection</div>
+              <div class="highlight-item"><i class="fa-solid fa-check"></i> Actionable business forensics synthesis</div>
+            </div>
+            <div class="project-stack">
+              <span>Tableau</span>
+              <span>Excel</span>
+              <span>Forensic Tech</span>
+              <span>Anomaly Detection</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-sm btn-primary project-modal-trigger" data-modal="modal-deloitte">
+                <i class="fa-solid fa-circle-info"></i> Project Details
+              </button>
+              <a href="assets/certificates/Deloitte DATA  Analytics_completion_certificate.pdf" target="_blank" class="btn btn-sm btn-outline">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AI DEMO / PLAYGROUND SECTION -->
+    <section class="section demo-section" id="demo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Interactive Lab</span>
+          <h2 class="section-title">Test Live AI Models</h2>
+          <p class="section-subtitle">Experience interactive in-browser simulations of Faisal's core machine learning algorithms.</p>
+        </div>
+
+        <div class="demo-container">
+          <!-- Demo Tab Switcher -->
+          <div class="demo-tabs">
+            <button class="demo-tab-btn active" data-tab="churn-demo">
+              <i class="fa-solid fa-chart-pie"></i> 1. Churn Risk Predictor
+            </button>
+            <button class="demo-tab-btn" data-tab="sentiment-demo">
+              <i class="fa-solid fa-comments"></i> 2. Sentiment Analyzer (BERT Simulation)
+            </button>
+          </div>
+
+          <!-- TAB 1: CHURN PREDICTOR -->
+          <div class="demo-tab-panel active" id="churn-demo">
+            <div class="demo-card-grid">
+              <!-- Controls -->
+              <div class="demo-controls">
+                <div class="demo-control-title">
+                  <i class="fa-solid fa-sliders"></i> Adjust Customer Parameters:
+                </div>
+
+                <div class="slider-group">
+                  <div class="slider-header">
+                    <label for="tenure">Customer Tenure (Months):</label>
+                    <span id="tenure-val" class="slider-badge">12 mo</span>
+                  </div>
+                  <input type="range" id="tenure" min="1" max="72" value="12" class="demo-slider">
+                </div>
+
+                <div class="slider-group">
+                  <div class="slider-header">
+                    <label for="spend">Monthly Spend ($):</label>
+                    <span id="spend-val" class="slider-badge">$85</span>
+                  </div>
+                  <input type="range" id="spend" min="15" max="250" value="85" class="demo-slider">
+                </div>
+
+                <div class="slider-group">
+                  <div class="slider-header">
+                    <label for="tickets">Support Tickets Filed (Last 90d):</label>
+                    <span id="tickets-val" class="slider-badge">3</span>
+                  </div>
+                  <input type="range" id="tickets" min="0" max="10" value="3" class="demo-slider">
+                </div>
+
+                <div class="select-group">
+                  <label for="contract">Contract Structure:</label>
+                  <select id="contract" class="demo-select">
+                    <option value="month">Month-to-Month (Higher Risk)</option>
+                    <option value="one_year">One-Year Contract</option>
+                    <option value="two_year">Two-Year Contract (Highest Loyalty)</option>
+                  </select>
+                </div>
+
+                <button id="run-churn-btn" class="btn btn-primary btn-block">
+                  <i class="fa-solid fa-play"></i> Compute Prediction Probability
+                </button>
+              </div>
+
+              <!-- Output Display -->
+              <div class="demo-output">
+                <div class="output-header">
+                  <div class="output-title"><i class="fa-solid fa-brain"></i> Model Prediction Output</div>
+                  <span class="model-badge">Logistic Regression (89% Acc)</span>
+                </div>
+
+                <div class="meter-container">
+                  <div class="gauge-ring">
+                    <svg viewBox="0 0 100 100" class="gauge-svg">
+                      <circle class="gauge-bg" cx="50" cy="50" r="42"></circle>
+                      <circle class="gauge-fill" id="churn-gauge-fill" cx="50" cy="50" r="42"></circle>
+                    </svg>
+                    <div class="gauge-center">
+                      <span id="churn-probability" class="gauge-score">42%</span>
+                      <span class="gauge-label">Churn Risk</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="prediction-status" id="churn-status-box">
+                  <span class="status-title">Status:</span>
+                  <span id="churn-status-text" class="status-badge medium">Moderate Risk</span>
+                </div>
+
+                <div class="feature-importance-box">
+                  <div class="fib-title"><i class="fa-solid fa-magnifying-glass-chart"></i> Top Contributing Drivers:</div>
+                  <div class="fib-item">
+                    <span>Support Ticket Frequency</span>
+                    <span class="fib-impact high">+32% Risk</span>
+                  </div>
+                  <div class="fib-item">
+                    <span>Contract Terms</span>
+                    <span class="fib-impact medium" id="contract-impact">+18% Risk</span>
+                  </div>
+                  <div class="fib-item">
+                    <span>Tenure Loyalty</span>
+                    <span class="fib-impact low" id="tenure-impact">-15% Risk</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: SENTIMENT ANALYZER -->
+          <div class="demo-tab-panel" id="sentiment-demo">
+            <div class="demo-card-grid">
+              <div class="demo-controls">
+                <div class="demo-control-title">
+                  <i class="fa-solid fa-pen-nib"></i> Input Customer Review:
+                </div>
+
+                <textarea id="sentiment-input" class="sentiment-textarea" rows="4" placeholder="Type a product or customer review here...">The machine learning pipeline built by Faisal Rehman exceeded our throughput expectations and delivered clean predictions!</textarea>
+
+                <div class="sample-chips-label">Or select a pre-tested sample:</div>
+                <div class="sample-chips">
+                  <button class="chip-sample" data-text="The machine learning pipeline built by Faisal Rehman exceeded our throughput expectations and delivered clean predictions!">🌟 Positive High-Impact</button>
+                  <button class="chip-sample" data-text="The model responses are intermittently delayed and require debugging on error handling.">⚠️ Critical Feedback</button>
+                  <button class="chip-sample" data-text="The system processed the batch files according to the standard baseline specifications.">⚪ Neutral Baseline</button>
+                </div>
+
+                <button id="run-sentiment-btn" class="btn btn-primary btn-block">
+                  <i class="fa-solid fa-brain"></i> Run BERT Transformer Inference
+                </button>
+              </div>
+
+              <div class="demo-output">
+                <div class="output-header">
+                  <div class="output-title"><i class="fa-solid fa-robot"></i> BERT Classification Result</div>
+                  <span class="model-badge">Fine-Tuned BERT REST API</span>
+                </div>
+
+                <div class="sentiment-result-card" id="sentiment-result-card">
+                  <div class="sentiment-badge-wrapper">
+                    <span class="sentiment-emoji" id="sentiment-emoji">😊</span>
+                    <div class="sentiment-primary-text">
+                      <h4 id="sentiment-label">POSITIVE</h4>
+                      <p id="sentiment-confidence">96.4% Model Confidence</p>
+                    </div>
+                  </div>
+
+                  <div class="sentiment-bars">
+                    <div class="bar-row">
+                      <span class="bar-label">Positive</span>
+                      <div class="bar-track">
+                        <div class="bar-progress positive-bar" id="bar-pos" style="width: 96.4%"></div>
+                      </div>
+                      <span class="bar-num" id="val-pos">96%</span>
+                    </div>
+
+                    <div class="bar-row">
+                      <span class="bar-label">Neutral</span>
+                      <div class="bar-track">
+                        <div class="bar-progress neutral-bar" id="bar-neu" style="width: 2.8%"></div>
+                      </div>
+                      <span class="bar-num" id="val-neu">3%</span>
+                    </div>
+
+                    <div class="bar-row">
+                      <span class="bar-label">Negative</span>
+                      <div class="bar-track">
+                        <div class="bar-progress negative-bar" id="bar-neg" style="width: 0.8%"></div>
+                      </div>
+                      <span class="bar-num" id="val-neg">1%</span>
+                    </div>
+                  </div>
+
+                  <div class="latency-pill">
+                    <i class="fa-solid fa-bolt"></i> Latency: <strong>38ms</strong> | Token Length: <span id="token-count">19</span> tokens
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE & VIRTUAL SIMULATIONS -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Experience</span>
+          <h2 class="section-title">Work & Industry Simulations</h2>
+          <p class="section-subtitle">Real-world delivery across corporate consulting, algorithmic development, and finance.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1: Data Scientist / Python Developer -->
+          <div class="timeline-item">
+            <div class="timeline-marker"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge role">Hands-on Experience</span>
+                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> Ongoing</span>
+              </div>
+              <h3 class="timeline-title">Data Scientist / Python Developer</h3>
+              <div class="timeline-company"><i class="fa-solid fa-code-branch"></i> Machine Learning & AI Engineering</div>
+              <ul class="timeline-list">
+                <li>Built and deployed supervised and unsupervised ML models (classification, regression, clustering), achieving measurable improvements in prediction accuracy.</li>
+                <li>Designed end-to-end data pipelines covering raw ingestion, preprocessing, automated feature engineering, and model training.</li>
+                <li>Conducted comprehensive exploratory data analysis (EDA) and delivered interactive Tableau dashboards translating data into actionable business insights.</li>
+                <li>Developed NLP solutions including text classification and sentiment analysis, and engineered computer vision pipelines with OpenCV.</li>
+                <li>Automated reporting workflows with production Python scripts, significantly reducing manual processing time.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Python</span>
+                <span>Scikit-Learn</span>
+                <span>FastAPI</span>
+                <span>Docker</span>
+                <span>OpenCV</span>
+                <span>Tableau</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: JPMorgan Chase & Co. -->
+          <div class="timeline-item">
+            <div class="timeline-marker"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge simulation">Virtual Experience</span>
+                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> July 2026</span>
+              </div>
+              <h3 class="timeline-title">Quantitative Research Virtual Experience</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> JPMorgan Chase & Co. — Forage</div>
+              <ul class="timeline-list">
+                <li>Completed an intensive simulation focused on quantitative research methods and financial data analysis.</li>
+                <li>Analyzed a large book of loans to estimate customer probability of default using statistical modeling.</li>
+                <li>Formulated and applied dynamic programming algorithms to convert continuous FICO credit scores into categorical risk tiers for credit default prediction.</li>
+              </ul>
+              <div class="timeline-actions">
+                <a href="assets/certificates/Quantitative_Research_completion_certificate.pdf" target="_blank" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-certificate"></i> View JPMorgan Certificate
+                </a>
+              </div>
+              <div class="timeline-tags">
+                <span>Quantitative Finance</span>
+                <span>Dynamic Programming</span>
+                <span>Statistical Modeling</span>
+                <span>Risk Analysis</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: Walmart USA -->
+          <div class="timeline-item">
+            <div class="timeline-marker"><i class="fa-solid fa-cart-shopping"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge simulation">Virtual Experience</span>
+                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> July 2026</span>
+              </div>
+              <h3 class="timeline-title">Advanced Software Engineering Virtual Experience</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Walmart USA — Forage</div>
+              <ul class="timeline-list">
+                <li>Solved complex software engineering challenges across multiple departmental systems in the Advanced Software Engineering simulation.</li>
+                <li>Developed a novel heap data structure in Java for Walmart's shipping department logistics, demonstrating deep algorithmic problem-solving.</li>
+                <li>Designed a comprehensive UML class diagram for a data processor handling multiple operating modes and database connections.</li>
+                <li>Architected an entity relationship diagram (ERD) to design a new relational database tailored to pet department requirements.</li>
+              </ul>
+              <div class="timeline-actions">
+                <a href="assets/certificates/Advanced_softwareEngineering_completion_certificate.pdf" target="_blank" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-certificate"></i> View Walmart Certificate
+                </a>
+              </div>
+              <div class="timeline-tags">
+                <span>Java</span>
+                <span>Heap Data Structures</span>
+                <span>UML Diagrams</span>
+                <span>ER Diagrams</span>
+                <span>Database Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 4: Deloitte Australia - Data Analytics -->
+          <div class="timeline-item">
+            <div class="timeline-marker"><i class="fa-solid fa-chart-pie"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge simulation">Virtual Experience</span>
+                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> July 2026</span>
+              </div>
+              <h3 class="timeline-title">Data Analytics Job Simulation</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Deloitte Australia — Forage</div>
+              <ul class="timeline-list">
+                <li>Completed an enterprise job simulation involving data analytics and forensic technology consulting.</li>
+                <li>Built an interactive data dashboard using Tableau to visualize, interrogate, and communicate forensic findings.</li>
+                <li>Applied advanced Excel methods to classify complex data and extract actionable business conclusions.</li>
+              </ul>
+              <div class="timeline-actions">
+                <a href="assets/certificates/Deloitte DATA  Analytics_completion_certificate.pdf" target="_blank" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-certificate"></i> View Deloitte Analytics Certificate
+                </a>
+              </div>
+              <div class="timeline-tags">
+                <span>Tableau</span>
+                <span>Forensic Technology</span>
+                <span>Advanced Excel</span>
+                <span>Data Classification</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 5: Deloitte Australia - Cyber -->
+          <div class="timeline-item">
+            <div class="timeline-marker"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-badge simulation">Virtual Experience</span>
+                <span class="timeline-date"><i class="fa-solid fa-calendar"></i> July 2026</span>
+              </div>
+              <h3 class="timeline-title">Cyber Job Simulation</h3>
+              <div class="timeline-company"><i class="fa-solid fa-building"></i> Deloitte Australia — Forage</div>
+              <ul class="timeline-list">
+                <li>Analyzed server and web activity logs to detect anomalous patterns as part of an active cybersecurity breach investigation.</li>
+                <li>Supported a simulated live client engagement involving a critical security incident.</li>
+                <li>Identified suspicious user activity and vectors by answering targeted forensic investigation queries.</li>
+              </ul>
+              <div class="timeline-actions">
+                <a href="assets/certificates/Cyber_completion_certificate.pdf" target="_blank" class="btn btn-sm btn-outline">
+                  <i class="fa-solid fa-certificate"></i> View Deloitte Cyber Certificate
+                </a>
+              </div>
+              <div class="timeline-tags">
+                <span>Log Anomaly Detection</span>
+                <span>Cyber Forensics</span>
+                <span>Security Analysis</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academics & Credentials</span>
+          <h2 class="section-title">Education & Certifications</h2>
+          <p class="section-subtitle">Solid mathematical foundation backed by globally recognized industry certifications.</p>
+        </div>
+
+        <div class="edu-cert-grid">
+          <!-- Degree Card -->
+          <div class="edu-card">
+            <div class="edu-badge"><i class="fa-solid fa-award"></i> Degree Program</div>
+            <div class="edu-institution">The Superior University Lahore</div>
+            <h3 class="edu-degree">Bachelor of Science in Data Science</h3>
+            <div class="edu-period"><i class="fa-solid fa-calendar-days"></i> 2021 – 2025</div>
+            <p class="edu-desc">
+              Comprehensive curriculum blending statistical theory, algorithm design, artificial intelligence, and scalable database management.
+            </p>
+            <div class="coursework-title"><i class="fa-solid fa-book-open"></i> Key Relevant Coursework:</div>
+            <div class="coursework-tags">
+              <span>Machine Learning</span>
+              <span>Artificial Intelligence</span>
+              <span>Data Structures</span>
+              <span>Statistics & Probability</span>
+              <span>Database Systems</span>
+            </div>
+          </div>
+
+          <!-- Certifications Card -->
+          <div class="cert-card-wrapper">
+            <div class="cert-header">
+              <i class="fa-solid fa-certificate"></i> Professional Certifications
+            </div>
+
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
+                <div class="cert-info">
+                  <h4>Machine Learning Specialization</h4>
+                  <div class="cert-issuer">Coursera (Andrew Ng / DeepLearning.AI)</div>
+                  <p class="cert-desc">Supervised Learning, Neural Networks, Advanced Learning Algorithms, Unsupervised Learning.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div class="cert-info">
+                  <h4>Deep Learning Specialization</h4>
+                  <div class="cert-issuer">deeplearning.ai</div>
+                  <p class="cert-desc">CNNs, RNNs, Sequence Models, Hyperparameter Tuning, and Structuring Machine Learning Projects.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+                <div class="cert-info">
+                  <h4>Python for Data Science and AI</h4>
+                  <div class="cert-issuer">IBM</div>
+                  <p class="cert-desc">Python fundamentals, data structures, Pandas & NumPy data wrangling, and REST APIs.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <div class="cert-info">
+                  <h4>Quantitative Research Virtual Experience</h4>
+                  <div class="cert-issuer">JPMorgan Chase & Co. (Forage)</div>
+                  <a href="assets/certificates/Quantitative_Research_completion_certificate.pdf" target="_blank" class="cert-link">View Certificate &rarr;</a>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                <div class="cert-info">
+                  <h4>Data Analytics & Forensic Technology</h4>
+                  <div class="cert-issuer">Deloitte Australia (Forage)</div>
+                  <a href="assets/certificates/Deloitte DATA  Analytics_completion_certificate.pdf" target="_blank" class="cert-link">View Certificate &rarr;</a>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="cert-info">
+                  <h4>Advanced Software Engineering</h4>
+                  <div class="cert-issuer">Walmart USA (Forage)</div>
+                  <a href="assets/certificates/Advanced_softwareEngineering_completion_certificate.pdf" target="_blank" class="cert-link">View Certificate &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & HIRE ME SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fa-solid fa-handshake"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Great</h2>
+          <p class="section-subtitle">Interested in hiring me or collaborating on an AI / Data Science initiative? Reach out anytime.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Info Cards -->
+          <div class="contact-info-col">
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Email Address</span>
+                <a href="mailto:faisalrehman9t6t@gmail.com" class="contact-value" id="email-text">faisalrehman9t6t@gmail.com</a>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" title="Copy Email to Clipboard">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Phone & WhatsApp</span>
+                <a href="tel:+923211954663" class="contact-value" id="phone-text">+92 321 195 4663</a>
+              </div>
+              <button class="copy-btn" id="copy-phone-btn" title="Copy Phone to Clipboard">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">LinkedIn Profile</span>
+                <a href="https://linkedin.com/in/faisal-rehman-057088278" target="_blank" rel="noopener noreferrer" class="contact-value">
+                  linkedin.com/in/faisal-rehman
+                </a>
+              </div>
+              <a href="https://linkedin.com/in/faisal-rehman-057088278" target="_blank" rel="noopener noreferrer" class="copy-btn" title="Open LinkedIn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Current Location</span>
+                <span class="contact-value">Lahore, Punjab, Pakistan</span>
+              </div>
+            </div>
+
+            <!-- Resume Download Box -->
+            <div class="resume-promo-box">
+              <div class="resume-promo-content">
+                <i class="fa-solid fa-file-pdf resume-big-icon"></i>
+                <div>
+                  <h4>Need a copy of my Resume?</h4>
+                  <p>Download the full ATS-friendly PDF containing complete project and coursework details.</p>
+                </div>
+              </div>
+              <a href="Faisal_Rehman_CV.pdf" download="Faisal_Rehman_CV.pdf" target="_blank" class="btn btn-outline btn-block">
+                <i class="fa-solid fa-download"></i> Download Faisal Rehman CV
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Message Form -->
+          <div class="contact-form-col">
+            <div class="form-container">
+              <h3 class="form-title"><i class="fa-solid fa-paper-plane"></i> Send a Message</h3>
+              <p class="form-desc">Fill out the form below to initiate direct communication.</p>
+
+              <form id="contact-form">
+                <div class="form-group">
+                  <label for="form-name">Your Full Name <span class="required">*</span></label>
+                  <input type="text" id="form-name" required placeholder="e.g. Sarah Jenkins">
+                </div>
+
+                <div class="form-group">
+                  <label for="form-email">Your Work Email <span class="required">*</span></label>
+                  <input type="email" id="form-email" required placeholder="name@company.com">
+                </div>
+
+                <div class="form-group">
+                  <label for="form-subject">Subject</label>
+                  <input type="text" id="form-subject" placeholder="Opportunity: Data Scientist / AI Engineer">
+                </div>
+
+                <div class="form-group">
+                  <label for="form-message">Message <span class="required">*</span></label>
+                  <textarea id="form-message" rows="5" required placeholder="Hi Faisal, I saw your portfolio and would like to discuss a Data Science / Machine Learning role..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                  <i class="fa-solid fa-paper-plane"></i> Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="brand-logo"><span class="logo-symbol">FR</span> Faisal Rehman</span>
+        <p class="footer-tagline">Data Scientist & AI / ML Engineer • Transforming raw data into high-accuracy intelligence.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Faisal Rehman. All rights reserved.</p>
+        <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL FOR PROJECT DETAILS -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-window">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close dialog">&times;</button>
+      <div id="modal-content-body">
+        <!-- Injected dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Scripts -->
+  <script src="script.js?v=7.0"></script>
+</body>
+</html>
